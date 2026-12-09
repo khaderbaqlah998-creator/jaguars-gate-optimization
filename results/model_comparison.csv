@@ -1,0 +1,3 @@
+scenario,queue_time,fans_waiting_at_kickoff,fans_redirected
+0% rerouting,77200.0,2090,0.0
+20% rerouting,73460.0,2030,1321.1999999999998

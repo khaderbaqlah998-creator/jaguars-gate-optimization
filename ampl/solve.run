@@ -1,0 +1,18 @@
+
+reset;
+
+model ampl/gate_model.mod;
+data ampl/gate_data.dat;
+
+option solver highs;
+
+solve;
+
+display TotalQueueTime;
+
+display
+    sum {g in GATES} queue[g,24];
+
+display
+    sum {i in GATES, j in GATES, t in TIMES:
+        i != j} x[i,j,t];
